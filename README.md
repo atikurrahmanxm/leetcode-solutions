@@ -80,6 +80,7 @@ My solutions to LeetCode algorithmic problems.
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0645-set-mismatch](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/0645-set-mismatch) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -163,6 +164,7 @@ My solutions to LeetCode algorithmic problems.
 | [0009-palindrome-number](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/0029-divide-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0836-rectangle-overlap](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/0836-rectangle-overlap) |
