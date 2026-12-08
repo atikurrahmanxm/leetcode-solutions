@@ -34,6 +34,7 @@ My solutions to LeetCode algorithmic problems.
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1929-concatenation-of-array](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2256-minimum-average-difference](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [2747-count-zero-request-servers](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -365,6 +366,7 @@ My solutions to LeetCode algorithmic problems.
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/atikurrahmanxm/leetcode-solutions/tree/master/3364-minimum-positive-sum-subarray) |
 ## String Matching
 |  |
